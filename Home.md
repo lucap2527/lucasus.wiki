@@ -24,6 +24,9 @@ Review Ticket - https://github.com/shekark642/M221p2-roopies/issues/30
 Tech Talk Notes 
 <br>
 - A queue is when you line up items, very popular data structure
+<br>
 - In queue means to add to the queue while dequeue is to remove items from it 
+<br>
 - push is to add to a stack while pop is to remove from a stack
+<br>
 - Nodes are used to connect multiple components 

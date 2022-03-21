@@ -23,7 +23,14 @@
 1. Pop the elements from the queue and insert into the stack. (Topmost element of the stack is the last element of the queue)
 2. Pop the elements of the stack to insert back into the queue. (The last element is the first one to be inserted into the queue)
 ![duck](https://github.com/lucap2527/lucasus/blob/gh-pages/Screenshot%202022-03-20%20204651.png)
-
+## Build Stack ##
+* There is a multitude of different functions one can perform with a stack, and with these are pretty much endless possibilities as to what you can do with these functions
+1. push (to add a new item to the top)
+2. pop (to remove the most top item)
+3. peek (to get the most top item)
+4. isEmpty (to check whether the stack is empty)
+5. size (to get the size of the stack)
+6. search (to search for objects)
 
 
 GitHub review page,  Replit for runtime to TT1 Challenges.

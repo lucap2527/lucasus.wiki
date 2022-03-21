@@ -18,11 +18,13 @@
 2) Make another queue, add the node having least value from the other two queues(the pointer's node having the smallest value) to it and move that pointer to the next node.
 3) Again compare the node's values and add the node having the smallest value to the queue and move that pointer to the next node.
 4) Keep doing this until rear of both the queues are reached.
+
 ![bear](https://github.com/lucap2527/lucasus/blob/gh-pages/Screenshot%202022-03-20%20204429.png)
 ## Reversing a Queue ##
 * For reversing the queue one approach could be to store the elements of the queue in a temporary data structure in a manner such that if we re-insert the elements in the queue they would get inserted in reverse order. So now our task is to choose such data-structure which can serve the purpose. According to the approach, the data-structure should have the property of ‘LIFO’ as the last element to be inserted in the data structure should actually be the first element of the reversed queue. The stack could help in approaching this problem. This will be a two-step process: 
 1. Pop the elements from the queue and insert into the stack. (Topmost element of the stack is the last element of the queue)
 2. Pop the elements of the stack to insert back into the queue. (The last element is the first one to be inserted into the queue)
+
 ![duck](https://github.com/lucap2527/lucasus/blob/gh-pages/Screenshot%202022-03-20%20204651.png)
 ## Build Stack ##
 * There is a multitude of different functions one can perform with a stack, and with these are pretty much endless possibilities as to what you can do with these functions:

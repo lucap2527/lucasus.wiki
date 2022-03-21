@@ -11,7 +11,12 @@
 ![amogus](https://github.com/lucap2527/lucasus/blob/gh-pages/Screenshot%202022-03-20%20203734.png)
 * In order to add an element in a queue, we can use the add() method. The insertion order is not retained in the PriorityQueue. The elements are stored based on the priority order which is ascending by default. 
 ![amogus](https://github.com/lucap2527/lucasus/blob/gh-pages/Screenshot%202022-03-20%20203709.png)
-
+## Merge 2 Queues ##
+* In order to merge 2 queues there is a list of steps you must go through, 
+1) Make pointers for both of the queues.
+2) Make another queue, add the node having least value from the other two queues(the pointer's node having the smallest value) to it and move that pointer to the next node.
+3) Again compare the node's values and add the node having the smallest value to the queue and move that pointer to the next node.
+4) Keep doing this until rear of both the queues are reached.
 
 
 

@@ -5,6 +5,13 @@
 * Generics means parameterized types. The idea is to allow type (Integer, String, … etc., and user-defined types) to be a parameter to methods, classes, and interfaces. Using Generics, it is possible to create classes that work with different data types. An entity such as class, interface, or method that operates on a parameterized type is a generic entity.
 * The Object is the superclass of all other classes, and Object reference can refer to any object. These features lack type safety. Generics add that type of safety feature. We will discuss that type of safety feature in later examples. Generics in Java are similar to templates in C++. For example, classes like HashSet, ArrayList, HashMap, etc., use generics very well. There are some fundamental differences between the two approaches to generic types. 
 ![sus](https://github.com/lucap2527/lucasus/blob/gh-pages/Screenshot%202022-03-20%20203333.png)
+## Queue Add and Delete ##
+* The Queue interface present in the java.util package and extends the Collection interface is used to hold the elements about to be processed in FIFO(First In First Out) order. It is an ordered list of objects with its use limited to insert elements at the end of the list and deleting elements from the start of the list, (i.e.), it follows the FIFO or the First-In-First-Out principle.
+* The remove() method of Queue Interface returns and removes the element at the front the container. It deletes the head of the container. The method throws an NoSuchElementException when the Queue is empty.
+![amogus](https://github.com/lucap2527/lucasus/blob/gh-pages/Screenshot%202022-03-20%20203734.png)
+* In order to add an element in a queue, we can use the add() method. The insertion order is not retained in the PriorityQueue. The elements are stored based on the priority order which is ascending by default. 
+![amogus](https://github.com/lucap2527/lucasus/blob/gh-pages/Screenshot%202022-03-20%20203709.png)
+
 
 
 

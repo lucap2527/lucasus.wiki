@@ -6,6 +6,7 @@
 ## Question 7
 ![sus](https://github.com/lucap2527/lucasus/blob/gh-pages/Screenshot%202022-04-24%20110805.png)
 * The output below matches the question code output, therefor this would be the correct answer. The one I had chosen was neither in the right order or had the right number or type of values that should be outputted.
+
 ![sussy](https://github.com/lucap2527/lucasus/blob/gh-pages/Screenshot%202022-04-24%20110848.png)
 ## Question 14
 ![bakky](https://github.com/lucap2527/lucasus/blob/gh-pages/Screenshot%202022-04-24%20111008.png)

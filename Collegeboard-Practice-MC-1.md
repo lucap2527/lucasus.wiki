@@ -32,3 +32,15 @@
 ## Question 35
 ![35](https://github.com/lucap2527/lucasus/blob/gh-pages/Screenshot%202022-04-24%20113407.png)
 * 6 is returned as that is the smallest n value in the array that has a 8 in it, the other positions would've been outputted if that 6th term 8 was replaced with something else.
+## Question 36
+* Same code as above
+* The midpoint will be calculated 11 times because that is how many times you will need to cut the data in half to find the target value confidently, you could do it less but at that point you would be estimating to a certain degree.
+## Question 37
+![37](https://github.com/lucap2527/lucasus/blob/gh-pages/Screenshot%202022-04-24%20114305.png)
+* 2 and 3 are the only code options that properly give the intended result by concatenating the words or linking them together to give the intended string.
+## Question 38
+![38](https://github.com/lucap2527/lucasus/blob/gh-pages/Screenshot%202022-04-24%20114634.png)
+* The code will scan throughout the array given called numbers and goes from right to left or end to beginning of the array and sees how many numbers are equal to the value being compared to. The method is reran everytime a number is compared to wether it is equal to or not with one less number in the array (the one compared to).
+## Question 39
+![39](https://github.com/lucap2527/lucasus/blob/gh-pages/Screenshot%202022-04-24%20115226.png)
+* The code will first output the arraylist going down the terms in order just as they're provided then the next line will just be alex because that is what the for loop is setting all the terms to.

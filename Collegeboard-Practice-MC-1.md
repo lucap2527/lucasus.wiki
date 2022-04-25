@@ -17,6 +17,7 @@
 * Unit 10: Recursion: https://www.w3schools.com/java/java_recursion.asp
 
 # College Board Practice MC Corrections
+![score](https://github.com/lucap2527/lucasus/blob/gh-pages/Screenshot%202022-04-24%20190203.png)
 
 ## Question 6
 ![baka](https://github.com/lucap2527/lucasus/blob/gh-pages/Screenshot%202022-04-24%20110534.png)

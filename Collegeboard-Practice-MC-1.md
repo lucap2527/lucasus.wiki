@@ -1,3 +1,21 @@
+# Study Plan For Week 1
+* Monday: Code academy daily lessons for ap test, collegeboard videos, 
+* Tuesday: previous ap exam mc/frqs, Code academy daily lessons for ap test
+* Wednesday: Collegeboard videos/notes, code academy, look at tips videos
+* Thursday: Look into specific topics such as array lists or two dimensional arrays, code academy 
+* Friday: Code academy, previous ap exam mc/frqs, if extra time is available look into specific topics that you don't understand or are having trouble with
+# Study Guide and Basic Resources
+* Unit 1 Primitive Types: https://www.w3schools.com/java/java_data_types.asp 
+* Unit 2: Using Objects: https://www.geeksforgeeks.org/data-types-in-java/
+* Unit 3: Boolean Expressions and if Statements: https://www.w3schools.com/java/java_conditions.asp
+* Unit 4: Iteration: https://www.geeksforgeeks.org/iterators-in-java/
+* Unit 5: Writing Classes: https://www.w3schools.com/java/java_classes.asp
+* Unit 6: Array: https://www.w3schools.com/java/java_arrays.asp
+* Unit 7: ArrayList: https://www.w3schools.com/java/java_arraylist.asp
+* Unit 8: 2D Array: https://www.geeksforgeeks.org/multidimensional-arrays-in-java/
+* Unit 9: Inheritance: https://www.geeksforgeeks.org/inheritance-in-java/
+* Unit 10: Recursion: https://www.w3schools.com/java/java_recursion.asp
+
 # College Board Practice MC Corrections
 
 ## Question 6
